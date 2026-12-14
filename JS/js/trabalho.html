@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            background-color: #030000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            width: 100%;
+            max-width: 400px;
+            background-color: #494b4d;
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        form{
+            background: rgba(56, 55, 55, 0.15);
+            max-width: 400px;
+            margin-left: 10%;
+            margin-top: 1%;
+            border-radius: 8%;
+        }
+
+        h1 {
+            background-color: #000103;
+            color: #ffffff;
+            margin: 0 0 15px 0;
+            padding: 18px 20px;
+            font-size: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        
+        label, input, select {
+            margin-left: 25px;
+            margin-right: 25px;
+        }
+
+        label {
+            color: #000000;
+            font-size: 15px;
+            font-weight: bold;
+            margin-top: 35px;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"], select {
+            width: 90%;
+            padding: 10px 12px;
+            border: none;
+            border-radius: 6px;
+            background-color: #fdfdfd;
+            font-size: 16px;
+            color: #000000;
+        }
+
+        input[type="submit"] {
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            padding: 12px;
+            font-size: 15px;
+            margin-top: 20px;
+            margin-bottom: 25px;
+            font-weight: bold;
+            width: 90%;
+        }
+
+
+        body{
+  		background-image: url('sul.webp');
+  		background-size: cover;
+  		background-repeat: no repeat;
+  		background-position: center;
+  	}
+    
+
+    </style>
+</head>
+<body>
+
+    <form action="https://sheetdb.io/api/v1/6h8k47zzele4q" method="post">
+        
+        <h1>Formulário de Contato</h1>
+
+        <label for="nome">Nome Completo</label>
+        <input type="text" name="data[nome completo]" id="nome completo">
+
+        <label for="telefone">Telefone</label>
+        <input type="text" name="data[sobrenome]" id="telefone">
+        
+        <label for="email">Email</label>
+        <input type="text" name="data[cidade]" id="email">
+
+        <label for="mensagem">Mensagem</label>
+        <input type="text" name="data[telefone]" id="mensagem">
+
+        <input type="submit" name="data[botão]" id="botão" value="ENVIAR">
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Ouvidoria</title>
+    <style>
+        body {
+            background: #300150;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+        #formLogin, #formOuvidoria {
+            background: #0000001e;
+            padding: 40px 30px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 380px;
+        }
+        #formLogin h1, #formOuvidoria h1 {
+            text-align: center;
+            color: #fdfdfd;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+        label {
+            display: block;
+            font-size: 14px;
+            color: #fdfcfc;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border: 1px solid #e000fd;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #ffffff;
+            background-color: #380252;
+            outline: none;
+            box-sizing: border-box;
+        }
+        button, input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #ff01f2 0%, #280150 100%);
+            color: #ffffff;
+            border-radius: 8px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+        }
+
+        body {
+            background: linear-gradient(rgba(0, 0, 0, 0.562), rgba(0, 0, 0, 0.6)), url('dbs.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <form id="formLogin">
+        <h1>LOGIN</h1>
+        <label for="user">Usuário</label>
+        <input type="text" name="user" id="user">
+
+        <label for="pass">Senha:</label>
+        <input type="password" name="pass" id="pass">
+        <button type="submit">Entrar</button>
+    </form>
+
+    <form id="formOuvidoria" class="hidden">
+        <h1>OUVIDORIA MEDICINA</h1>
+
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" class="nome">
+
+        <label for="idade">Idade</label>
+        <input type="number" id="idade" name="numero">
+
+        <label for="cidade">Cidade</label>
+        <select name="cidade" id="cidade">
+            <option value="Montes Claros">Montes Claros</option>
+            <option value="Belo Horizonte">Belo Horizonte</option>
+            <option value="Bocaiuva">Bocaiuva</option>
+        </select>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" class="email">
+        
+        <label for="cargo">Cargo</label>
+        <select name="cargo" id="cargo">
+            <option value="Cirurgião">Cirurgião</option>
+            <option value="Ortopedista">Ortopedista</option>
+            <option value="Pediatra">Pediatra</option>
+        </select>
+
+        <label for="arquivo">Selecione seu Arquivo</label>
+        <input type="file" id="arquivo" class="arquivo" name="arquivo" accept=".pdf, .png, .jpg">
+
+        <label for="data">Selecione uma Data de Atendimento:</label>
+        <input type="date" id="data" name="data">
+
+        <label for="mensagem">Mensagem</label>
+        <textarea name="mensagem" id="mensagem" rows="5" cols="30" placeholder="Faça sua Solicitação aqui..."></textarea>
+
+
+        <br><br>
+        <input type="submit" value="Enviar">
+    </form>
+
+<script>
+    const usuarios = [
+        {usuario: "fredy", senha: "senhaforte123"},
+        {usuario: "ze", senha: "123"},
+        {usuario: "rafael", senha: "123"},
+        {usuario: "caio", senha: "123"},
+        {usuario: "ana", senha: "123"},
+        {usuario: "douglas", senha: "123"},
+        {usuario: "pedro", senha: "123"},
+        {usuario: "pietro", senha: "123"},
+        {usuario: "carol", senha: "123"},
+        {usuario: "ayla", senha: "123"}
+    ];
+
+    document.getElementById("formLogin").addEventListener("submit", function(log) {
+        log.preventDefault();
+        const user = document.getElementById("user").value;
+        const pass = document.getElementById("pass").value;
+
+        const logado = usuarios.find(x => x.usuario === user && x.senha === pass);
+
+        if (logado) {
+            sessionStorage.setItem("usuarioLogado", logado.usuario);
+            document.getElementById("formLogin").classList.add("hidden");
+            document.getElementById("formOuvidoria").classList.remove("hidden");
+        } else {
+            alert("Usuário ou Senha incorretos.");
+        }
+    });
+
+    document.getElementById("formOuvidoria").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const API_SHEETDB = 'https://sheetdb.io/api/v1/hjadaolp3slxu';
+
+        const dados = {
+            data: {
+                nome: document.getElementById("nome").value,
+                idade: document.getElementById("idade").value,
+                cidade: document.getElementById("cidade").value,
+                email: document.email = document.getElementById("email").value,
+                cargo: document.getElementById("cargo").value,
+                arquivo: document.getElementById("arquivo").value,
+                data: String(document.getElementById("data").value),
+                mensagem: document.getElementById("mensagem").value,
+            }
+        };
+
+        fetch(API_SHEETDB, {
+            method: 'POST',
+            headers: {
+                'Accept': 'application/json',
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(dados)
+        })
+        .then(res => res.json())
+        .then(data => {
+            alert("Enviado com sucesso!");
+            document.getElementById("formOuvidoria").reset();
+        })
+        .catch(err => {
+            console.error(err);
+            alert("Erro ao enviar dados.");
+        });
+    });
+</script>
+
+</body>
+</html>
