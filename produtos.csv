@@ -1,0 +1,101 @@
+codigo,nome,categoria,preço,quantidade
+001,Arroz Tipo 1,Alimentos,"26,45",113
+002,Feijão Carioca 1kg,Alimentos,"14,76",38
+003,Óleo de Soja 900ml,Alimentos,"14,53",24
+004,Açúcar Refinado 1kg,Alimentos,"16,56",112
+005,Café Torrado 500g,Alimentos,"34,38",103
+006,Farinha de Trigo 1kg,Alimentos,"4,93",37
+007,Macarrão Espaguete 500g,Alimentos,"38,18",83
+008,Sal Refinado 1kg,Alimentos,"7,50",24
+009,Leite Integral 1L,Alimentos,"20,09",100
+010,Manteiga com Sal 200g,Alimentos,"18,31",28
+011,Queijo Mussarela 200g,Alimentos,"9,91",101
+012,Presunto Fatiado 200g,Alimentos,"28,53",77
+013,Biscoito Recheado 130g,Alimentos,"10,10",126
+014,Chocolate em Pó 400g,Alimentos,"38,39",111
+015,Azeite de Oliva 500ml,Alimentos,"5,74",95
+016,Molho de Tomate 340g,Alimentos,"36,47",41
+017,Milho Verde 170g,Alimentos,"44,51",38
+018,Ervilha em Conserva 170g,Alimentos,"33,46",47
+019,Atum em Pedaços 170g,Alimentos,"39,16",20
+020,Sardinha em Lata 125g,Alimentos,"16,04",125
+021,Refrigerante Guaraná 2L,Bebidas,"29,11",82
+022,Refrigerante Cola 2L,Bebidas,"24,28",24
+023,Suco de Laranja 1L,Bebidas,"38,17",102
+024,Água Mineral 500ml,Bebidas,"26,71",138
+025,Água com Gás 500ml,Bebidas,"12,10",149
+026,Cerveja Pilsen 350ml,Bebidas,"28,71",95
+027,Vinho Tinto Suave 750ml,Bebidas,"3,08",146
+028,Energético 250ml,Bebidas,"22,66",139
+029,Chá Gelado 1.5L,Bebidas,"26,66",122
+030,Achocolatado Pronto 200ml,Bebidas,"19,88",23
+031,Detergente Neutro 500ml,Limpeza,"41,82",61
+032,Sabão em Pó 800g,Limpeza,"36,18",36
+033,Amaciante Concentrado 500ml,Limpeza,"44,89",82
+034,Desinfetante Pinho 1L,Limpeza,"10,39",101
+035,Água Sanitária 1L,Limpeza,"28,22",33
+036,Lustra Móveis 200ml,Limpeza,"36,05",114
+037,Limpa Vidros 500ml,Limpeza,"29,10",101
+038,Esponja de Aço 8 unidades,Limpeza,"3,26",37
+039,Sabão em Barra 5 unidades,Limpeza,"41,09",108
+040,Multiuso Limpador 500ml,Limpeza,"3,10",105
+041,Sabonete em Barra 90g,Higiene Pessoal,"48,79",118
+042,Shampoo Neutro 350ml,Higiene Pessoal,"27,18",30
+043,Condicionador 350ml,Higiene Pessoal,"32,14",141
+044,Creme Dental 90g,Higiene Pessoal,"47,23",74
+045,Escova de Dentes,Higiene Pessoal,"27,75",60
+046,Papel Higiênico 12 rolos,Higiene Pessoal,"9,63",128
+047,Desodorante Roll-on 50ml,Higiene Pessoal,"20,07",133
+048,Fio Dental 50m,Higiene Pessoal,"4,55",49
+049,Haste Flexível 75 unidades,Higiene Pessoal,"23,67",20
+050,Creme para As Mãos 50g,Higiene Pessoal,"14,40",105
+051,Banana Prata 1kg,Hortifruti,"34,28",126
+052,Maçã Gala 1kg,Hortifruti,"31,93",15
+053,Tomate Italiano 1kg,Hortifruti,"7,54",31
+054,Cebola 1kg,Hortifruti,"26,18",37
+055,Alho 200g,Hortifruti,"6,35",17
+056,Batata Monalisa 1kg,Hortifruti,"39,42",111
+057,Cenoura 1kg,Hortifruti,"5,91",118
+058,Laranja Pera 1kg,Hortifruti,"3,85",97
+059,Limão Taiti 1kg,Hortifruti,"14,68",135
+060,Mamão Formosa 1kg,Hortifruti,"4,03",100
+061,Pão de Forma 500g,Padaria,"21,71",21
+062,Pão Francês 1kg,Padaria,"32,16",56
+063,Torrada Tradicional 140g,Padaria,"43,51",122
+064,Bolo de Fubá 400g,Padaria,"5,48",51
+065,Pão de Queijo 400g,Padaria,"19,77",75
+066,Arroz Tipo 1 Premium,Alimentos,"37,03",29
+067,Feijão Carioca 1kg Premium,Alimentos,"37,67",114
+068,Óleo de Soja 900ml Premium,Alimentos,"27,44",52
+069,Açúcar Refinado 1kg Premium,Alimentos,"44,90",89
+070,Café Torrado 500g Premium,Alimentos,"38,51",114
+071,Farinha de Trigo 1kg Premium,Alimentos,"19,60",101
+072,Macarrão Espaguete 500g Premium,Alimentos,"26,49",57
+073,Sal Refinado 1kg Premium,Alimentos,"39,73",113
+074,Leite Integral 1L Premium,Alimentos,"22,55",49
+075,Manteiga com Sal 200g Premium,Alimentos,"23,60",20
+076,Queijo Mussarela 200g Premium,Alimentos,"18,72",130
+077,Presunto Fatiado 200g Premium,Alimentos,"16,60",22
+078,Biscoito Recheado 130g Premium,Alimentos,"9,86",98
+079,Chocolate em Pó 400g Premium,Alimentos,"42,93",146
+080,Azeite de Oliva 500ml Premium,Alimentos,"28,33",102
+081,Molho de Tomate 340g Premium,Alimentos,"25,71",109
+082,Milho Verde 170g Premium,Alimentos,"12,94",102
+083,Ervilha em Conserva 170g Premium,Alimentos,"6,81",144
+084,Atum em Pedaços 170g Premium,Alimentos,"13,79",97
+085,Sardinha em Lata 125g Premium,Alimentos,"14,78",26
+086,Refrigerante Guaraná 2L Premium,Bebidas,"46,04",35
+087,Refrigerante Cola 2L Premium,Bebidas,"46,86",144
+088,Suco de Laranja 1L Premium,Bebidas,"11,76",19
+089,Água Mineral 500ml Premium,Bebidas,"11,51",74
+090,Água com Gás 500ml Premium,Bebidas,"6,45",96
+091,Cerveja Pilsen 350ml Premium,Bebidas,"6,39",49
+092,Vinho Tinto Suave 750ml Premium,Bebidas,"45,62",49
+093,Energético 250ml Premium,Bebidas,"38,97",138
+094,Chá Gelado 1.5L Premium,Bebidas,"25,34",116
+095,Achocolatado Pronto 200ml Premium,Bebidas,"38,55",80
+096,Detergente Neutro 500ml Premium,Limpeza,"35,62",139
+097,Sabão em Pó 800g Premium,Limpeza,"18,30",72
+098,Amaciante Concentrado 500ml Premium,Limpeza,"41,49",47
+099,Desinfetante Pinho 1L Premium,Limpeza,"30,79",16
+100,Água Sanitária 1L Premium,Limpeza,"44,18",141
